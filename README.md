@@ -6,20 +6,25 @@
 
 ### 주요기능
 * 현재 레진을 입력하면 레진이 다 차는 시간을 알려줍니다.
+* 현재 레진값 에서 입력한 레진값에 도달하는 시간을 알려줍니다.
   
 <br>
 
 ### 목차
-[1. 사이트 사용방법](#1-사이트-사용방법)
+[1. 사이트 사용방법_(레진 전부 차는 시간)](#1-사이트-사용방법_레진-전부-차는-시간)  
+[2. 사이트 사용방법_(레진 특정값까지 차는 시간)](#2-사이트-사용방법_레진-특정값까지-차는-시간)
+
 
 ---
 
-### 1. 사이트 사용방법
+
+### 1. 사이트 사용방법_(레진 전부 차는 시간)
 <br>
-<img width="768" height="450" alt="스크린샷 2026-11-23 152755" src="https://github.com/user-attachments/assets/62a089f6-a3b3-4ff3-9d59-463ac70e2108" />
+<img width="1057" height="457" alt="스크린샷 2026-12-04 095018" src="https://github.com/user-attachments/assets/5a611ba5-df2c-4ca5-9a00-b64d2f984642" />
+
+```1``` 을 누르신 후 이동한 페이지 에서 현재 레진의 갯수를 입력하십시오
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;1.[사이트](https://peropero1111.github.io/genshin-resin-calculator/) 에 들어가신 후에 뜨는 팝업에서 현재 레진의 갯수를 입력하십시오.
 <br>
 <br>
 <br>
@@ -29,9 +34,33 @@
 &nbsp;&nbsp;&nbsp;&nbsp;2. 입력하신다면 레진이 다 차는 시간을 (레진이 200개가 되는) 시간을 출력해 줍니다.
 
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;만약 내일에 레진이 다 찬다면 앞에 ```내일``` 이라는 말이 붙습니다.
+&nbsp;&nbsp;&nbsp;&nbsp;만약 내일에 레진이 다 찬다면 앞에 <code>내일</code> 이라는 말이 붙습니다.
 
 ---
+
+### 2. 사이트 사용방법_(레진 특정값까지 차는 시간)
+<br>
+<img width="1057" height="457" alt="스크린샷 2026-12-04 095018" src="https://github.com/user-attachments/assets/5a611ba5-df2c-4ca5-9a00-b64d2f984642" />
+
+```2``` 을 입력하신 후 이동한 페이지 에서 현재 레진의 갯수와 목표치를 입력하십시오
+
+
+<br>
+<br>
+<br>
+<br>
+<img width="910" height="387" alt="스크린샷 2026-12-04 095240" src="https://github.com/user-attachments/assets/e883ddd8-2b96-49fe-90ab-ac18ca42c5b3" />
+
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;2. 입력하신다면 레진이 특정치까지 차는 시간을 시간을 출력해 줍니다.
+
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;만약 내일에 레진이 다 찬다면 앞에 <code>내일</code> 이라는 말이 붙습니다.
+
+
+---
+
 ## 비공식 프로젝트 및 상표 안내
 
 `genshin-resin-calculator`는 비공식 팬 메이드 오픈소스 프로젝트입니다.
